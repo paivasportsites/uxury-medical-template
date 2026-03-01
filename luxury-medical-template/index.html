@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Victor Horizon | Plastic Surgery & Aesthetic Excellence</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --gold: #B8860B;        /* Dourado Imperial - Visível e Elegante */
+            --sapphire: #050A1A;    /* Azul Profundo Quase Preto */
+            --white: #FFFFFF;
+            --light-gold: #D4AF37;
+            --transition: all 0.5s ease;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Montserrat', sans-serif; background: var(--white); color: var(--sapphire); overflow-x: hidden; }
+        
+        h1, h2, h3 { font-family: 'Cinzel', serif; letter-spacing: 3px; text-transform: uppercase; }
+
+        .container { max-width: 1400px; margin: 0 auto; padding: 0 40px; }
+
+        /* HEADER */
+        header { 
+            position: fixed; width: 100%; top: 0; z-index: 1000; 
+            background: rgba(255, 255, 255, 0.98); border-bottom: 2px solid var(--gold);
+        }
+        nav { display: flex; justify-content: space-between; align-items: center; height: 100px; }
+        
+        .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+        .logo-symbol {
+            width: 50px; height: 50px; border: 2px solid var(--gold);
+            display: flex; align-items: center; justify-content: center;
+            font-size: 1.5rem; color: var(--sapphire); font-weight: bold;
+        }
+        .logo-text b { font-size: 1.3rem; color: var(--sapphire); display: block; line-height: 1; }
+        .logo-text span { font-size: 0.6rem; color: var(--gold); letter-spacing: 4px; font-weight: 700; text-transform: uppercase; }
+
+        .nav-links { display: flex; gap: 35px; }
+        .nav-links a { text-decoration: none; color: var(--sapphire); font-weight: 700; font-size: 0.8rem; text-transform: uppercase; transition: 0.3s; }
+        .nav-links a:hover { color: var(--gold); }
+
+        /* HERO - CLINICA NIVEL A */
+        .hero { 
+            height: 100vh; display: flex; align-items: center; position: relative;
+            /* Foto de clínica ultra luxuosa: recepção em mármore e design de elite */
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.2)), 
+                        url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=1920&auto=format&fit=crop'); 
+            background-size: cover; background-position: center; color: white;
+        }
+        .hero-content { max-width: 850px; z-index: 2; }
+        .hero h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.1; margin-bottom: 25px; text-shadow: 2px 2px 10px rgba(0,0,0,0.5); }
+        .hero h1 span { color: var(--light-gold); font-weight: 400; display: block; font-size: 0.6em; margin-bottom: 10px; }
+        .btn-gold { 
+            background: var(--gold); color: white; padding: 20px 45px; 
+            text-decoration: none; font-weight: 800; font-size: 0.9rem; letter-spacing: 2px; 
+            transition: var(--transition); display: inline-block; border: 2px solid var(--gold);
+        }
+        .btn-gold:hover { background: transparent; color: var(--gold); transform: scale(1.05); }
+
+        /* O MÉDICO - ALTO PADRÃO */
+        .section-doctor { padding: 120px 0; background: #F8F9FA; }
+        .doctor-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+        .doctor-img img { width: 100%; border: 10px solid white; box-shadow: 0 30px 60px rgba(0,0,0,0.1); }
+        .doctor-text h2 { font-size: 2.8rem; color: var(--sapphire); margin-bottom: 30px; }
+        .doctor-text p { font-size: 1.1rem; line-height: 1.8; color: #333; margin-bottom: 20px; }
+        .doctor-text .badge { color: var(--gold); font-weight: 700; letter-spacing: 2px; display: block; margin-bottom: 10px; }
+
+        /* PROCEDIMENTOS */
+        .section-services { padding: 120px 0; }
+        .title-center { text-align: center; margin-bottom: 70px; }
+        .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+        .service-card { position: relative; height: 500px; overflow: hidden; background: #000; }
+        .service-card img { width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: 0.6s; }
+        .service-card:hover img { transform: scale(1.1); opacity: 0.5; }
+        .service-overlay { position: absolute; bottom: 40px; left: 30px; color: white; }
+        .service-overlay h3 { font-size: 1.4rem; margin-bottom: 5px; }
+        .service-overlay b { color: var(--gold); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 3px; }
+
+        /* BLOG */
+        .section-blog { padding: 120px 0; background: var(--sapphire); color: white; }
+        .blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+        .blog-item img { width: 100%; height: 280px; object-fit: cover; border-bottom: 4px solid var(--gold); margin-bottom: 25px; }
+        .blog-item h4 { font-size: 1.2rem; margin-bottom: 15px; font-family: 'Cinzel'; }
+        .blog-item a { color: var(--gold); text-decoration: none; font-weight: 700; font-size: 0.8rem; border-bottom: 1px solid var(--gold); padding-bottom: 3px; }
+
+        /* MAPA E CONTATO */
+        .section-contact { padding: 100px 0; }
+        .contact-box { display: grid; grid-template-columns: 1fr 1fr; border-radius: 4px; overflow: hidden; box-shadow: 0 40px 80px rgba(0,0,0,0.1); }
+        .map-area { height: 600px; background: #ddd; }
+        .form-area { padding: 70px; background: white; border-left: 1px solid #eee; }
+        .form-area input, .form-area select, .form-area textarea { width: 100%; padding: 15px; margin-bottom: 20px; border: none; border-bottom: 2px solid #eee; font-family: 'Montserrat'; }
+        .form-area input:focus { border-color: var(--gold); outline: none; }
+
+        /* FOOTER */
+        footer { padding: 80px 0; background: #02050D; color: rgba(255,255,255,0.6); }
+        .footer-logo { margin-bottom: 30px; filter: brightness(0) invert(1); }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 60px; }
+        .footer-info h5 { color: white; margin-bottom: 20px; font-family: 'Cinzel'; }
+        .credit { text-align: center; padding-top: 50px; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 50px; font-size: 0.75rem; }
+        .credit a { color: var(--gold); text-decoration: none; font-weight: bold; }
+
+        @media (max-width: 1024px) {
+            .nav-links { display: none; }
+            .doctor-grid, .services-grid, .blog-grid, .contact-box { grid-template-columns: 1fr; }
+            .hero h1 { font-size: 2.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#home" class="logo">
+                    <div class="logo-symbol">VH</div>
+                    <div class="logo-text"><b>VICTOR HORIZON</b><span>ESTÉTICA DE ALTA DEFINIÇÃO</span></div>
+                </a>
+                <div class="nav-links">
+                    <a href="#home">Início</a>
+                    <a href="#medico">O Cirurgião</a>
+                    <a href="#servicos">Procedimentos</a>
+                    <a href="#blog">Ciência</a>
+                    <a href="#contato">Contato</a>
+                </div>
+                <a href="#contato" class="btn-gold" style="padding: 12px 25px; font-size: 0.7rem;">AGENDAR CONSULTA</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1><span>The Gold Standard</span>A Excelência em Cada Detalhe da sua Transformação.</h1>
+                <p>Ambiente exclusivo projetado para oferecer o máximo em segurança hospitalar e conforto personalizado.</p>
+                <a href="#contato" class="btn-gold">SOLICITAR AVALIAÇÃO VIP</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="medico" class="section-doctor">
+        <div class="container">
+            <div class="doctor-grid">
+                <div class="doctor-img">
+                    <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?q=80&w=800&auto=format&fit=crop" alt="Dr Victor Horizon">
+                </div>
+                <div class="doctor-text">
+                    <span class="badge">CIRURGIÃO PLÁSTICO</span>
+                    <h2>Dr. Victor Horizon</h2>
+                    <p><b>Membro Titular da SBCP</b> com especialização nos maiores centros de referência mundial.</p>
+                    <p>Referência em técnicas de <i>Deep Plane Facelift</i> e Lipoaspiração de Alta Definição, o Dr. Victor Horizon une a precisão tecnológica ao olhar artístico para resultados naturais e duradouros.</p>
+                    <p>Nossa filosofia é baseada na segurança do paciente acima de tudo, utilizando os melhores protocolos hospitalares do país.</p>
+                    <div style="margin-top: 30px; font-weight: bold; color: var(--gold);">CRM 123456-PE | RQE 78910</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicos" class="section-services">
+        <div class="container">
+            <div class="title-center">
+                <h2>Procedimentos <span>Signature</span></h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1596215143922-eedeaba0d91c?q=80&w=800&auto=format&fit=crop">
+                    <div class="service-overlay">
+                        <b>Corpo</b>
+                        <h3>Lipo HD Vaser</h3>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?q=80&w=800&auto=format&fit=crop">
+                    <div class="service-overlay">
+                        <b>Rosto</b>
+                        <h3>Rinoplastia Estruturada</h3>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1583417319070-4a69db38a482?q=80&w=800&auto=format&fit=crop">
+                    <div class="service-overlay">
+                        <b>Mama</b>
+                        <h3>Mamoplastia Dual Plane</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="blog" class="section-blog">
+        <div class="container">
+            <div style="margin-bottom: 60px;">
+                <h2>Inovação & Saúde</h2>
+            </div>
+            <div class="blog-grid">
+                <div class="blog-item">
+                    <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=600&auto=format&fit=crop">
+                    <h4>Pós-Operatório: O Guia de Recuperação Rápida.</h4>
+                    <a href="#contato">LER ARTIGO COMPLETO</a>
+                </div>
+                <div class="blog-item">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=600&auto=format&fit=crop">
+                    <h4>Tecnologia de Imagem 3D na Cirurgia Facial.</h4>
+                    <a href="#contato">LER ARTIGO COMPLETO</a>
+                </div>
+                <div class="blog-item">
+                    <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?q=80&w=600&auto=format&fit=crop">
+                    <h4>Escolhendo a Prótese de Silicone Ideal.</h4>
+                    <a href="#contato">LER ARTIGO COMPLETO</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="section-contact">
+        <div class="container">
+            <div class="contact-box">
+                <div class="map-area">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3950.134586362846!2d-34.89139262529241!3d-8.087702891941!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7ab1f66299385b5%3A0xc076ca22d364811a!2sRio%20Mar%20Recife!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+                <div class="form-area">
+                    <h2>Consultoria <span>Privada</span></h2>
+                    <form onsubmit="alert('Sua mensagem foi enviada com sucesso!'); return false;">
+                        <input type="text" placeholder="Nome Completo" required>
+                        <input type="email" placeholder="E-mail Pessoal" required>
+                        <select required>
+                            <option value="">Interesse Principal</option>
+                            <option>Lipoaspiração HD</option>
+                            <option>Mama / Prótese</option>
+                            <option>Face / Rinoplastia</option>
+                        </select>
+                        <textarea rows="5" placeholder="Como podemos te ajudar?"></textarea>
+                        <button type="submit" class="btn-gold" style="width: 100%; cursor: pointer;">SOLICITAR AGENDAMENTO</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="#home" class="logo footer-logo">
+                        <div class="logo-symbol">VH</div>
+                        <div class="logo-text"><b>VICTOR HORIZON</b><span>ESTÉTICA DE ALTA DEFINIÇÃO</span></div>
+                    </a>
+                    <p>Transformando vidas através da cirurgia plástica com ética, arte e segurança.</p>
+                </div>
+                <div class="footer-info">
+                    <h5>Unidades</h5>
+                    <p>Rio Mar Trade Center, Recife/PE</p>
+                    <p>Ed. Platinum, Itaim Bibi, SP</p>
+                </div>
+                <div class="footer-info">
+                    <h5>Contato</h5>
+                    <p>(81) 90000-0000</p>
+                    <p>contato@drvictor.com.br</p>
+                </div>
+            </div>
+            <div class="credit">
+                &copy; 2026 DR. VICTOR HORIZON. TODOS OS DIREITOS RESERVADOS. <br><br>
+                DESIGNED BY: <a href="http://www.paivasportsagency.com.br" target="_blank">EDUARDO PAIVA | PAIVA SPORTS AGENCY</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
